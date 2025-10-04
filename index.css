@@ -189,15 +189,13 @@
 }
 
 .section4-divider {
-    width: 12rem;
-    height: 11rem;
+    width: 10rem;
     position: relative;
 }
 
 .section4-divider-shape {
-    width: 10rem;
+    width: 100%;
     height: 3.3rem;
-    left: 1.5rem;
     top: 1.2rem;
     position: absolute;
     background-image: url(img/ligacao.webp);
@@ -434,12 +432,36 @@
         padding-bottom: 3rem;
     } 
 }
+@media (max-width: 1200px) {
+
+}
 @media (max-width: 890px){
     .section4-steps-container{
         display: none;
     }
     .section4-mobile-steps-container{
         display: block;
+    }
+}
+@media (max-width: 750px) {
+    .section4-step-box {
+        width: 10rem;
+    }
+    .section4-divider {
+        width: 5rem;
+    }
+}
+@media (max-width: 670px) {
+    .section4-step-box {
+        width: 9rem;
+    }
+    .section4-divider {
+        width: 4rem;
+    }
+    .section4-divider-shape {
+        width: 5rem;
+        height: 3.3rem;
+        top:0.5rem;
     }
 }
 @media (max-width: 610px) {
@@ -460,6 +482,9 @@
     }
     .section5-image {
         width: 100%;
+    }
+    .section4-divider {
+        display: none;
     }
 
     .section4-title-text-dark {
