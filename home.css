@@ -1,6 +1,13 @@
-body{
-    overflow-x: hidden;
-    width: 100vw;
+html, body {
+   
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
 }
 
 .cursor-pointer{
@@ -50,7 +57,9 @@ form{
     display: flex
 }
 
-
+.item-mobile{
+    display: none;
+}
 
 
 .section1 {
@@ -75,6 +84,10 @@ form{
     display: inline-flex;
    
     
+}
+
+.banner-container .form-group{
+    display: flex;
 }
 
 #email{
@@ -143,6 +156,9 @@ form{
     color: #685BC7;
 }
 
+.section-title{
+    font-size: 3rem;
+}
 /* Descrição */
 .description {
     width:90%;
@@ -232,7 +248,7 @@ form{
     padding-top: 4rem;
     padding-bottom: 2.5rem;
     background: white;
-    overflow: hidden;
+  
     justify-content: center;
     align-items: center;
     gap: 2rem;
@@ -301,7 +317,7 @@ form{
 
 .section4-title-text-dark {
     color: #161616;
-    font-size: 3rem;
+    
     font-family: "Nunito", sans-serif;;
     font-weight: 400;
     line-height: 1.2;
@@ -310,7 +326,7 @@ form{
 
 .section4-title-text-purple {
     color: #685BC7;
-    font-size: 3rem;
+   
     font-family: "Nunito", sans-serif;;
     font-weight: 400;
     line-height: 1.2;
@@ -323,7 +339,7 @@ form{
     padding-top: 4rem;
     padding-bottom: 2.5rem;
     background: white;
-    overflow: hidden;
+   
     flex-direction: column;
     justify-content: flex-start;
     align-items: center;
@@ -434,7 +450,7 @@ form{
     align-self: stretch;
     padding-top: 5rem;
     padding-bottom: 3rem;
-    overflow: hidden;
+   
     flex-direction: column;
     justify-content: center;
     align-items: center;
@@ -450,7 +466,7 @@ form{
 
 .section5-title-text-black {
     color: black;
-    font-size: 3rem;
+    
     font-family: "Nunito", sans-serif;;
     font-weight: 400;
     line-height: 1.2;
@@ -459,7 +475,7 @@ form{
 
 .section5-title-text-purple {
     color: #685BC7;
-    font-size: 3rem;
+    
     font-family: "Nunito", sans-serif;;
     font-weight: 400;
     line-height: 1.2;
@@ -471,7 +487,7 @@ form{
     padding-top: 3rem;
     padding-bottom: 3rem;
     background: #F5B6CD;
-    overflow: hidden;
+   
     justify-content: center;
     align-items: center;
     gap: 1rem;
@@ -497,7 +513,7 @@ form{
     align-self: stretch;
     padding-top: 2rem;
     padding-bottom: 2rem;
-    overflow: hidden;
+   
     flex-direction: column;
     justify-content: flex-start;
     align-items: flex-start;
@@ -530,7 +546,7 @@ form{
     align-self: stretch;
     padding: .5rem;
     background: white;
-    overflow: hidden;
+   
     border-radius: 15px;
     flex-direction: column;
     justify-content: center;
@@ -586,7 +602,7 @@ form{
     align-self: stretch;
     padding-top: 5rem;
     padding-bottom: 3rem;
-    overflow: hidden;
+   
     flex-direction: column;
     justify-content: center;
     align-items: center;
@@ -602,7 +618,7 @@ form{
 
 .section6-title-text-black {
     color: black;
-    font-size: 3rem;
+    
     font-family: "Nunito", sans-serif;;
     font-weight: 400;
     line-height: 1.2;
@@ -611,7 +627,7 @@ form{
 
 .section6-title-text-purple {
     color: #685BC7;
-    font-size: 3rem;
+    
     font-family: "Nunito", sans-serif;;
     font-weight: 400;
     line-height: 1.2;
@@ -752,7 +768,7 @@ form{
     align-self: stretch;
     padding-top: 5rem;
     padding-bottom: 3rem;
-    overflow: hidden;
+   
     flex-direction: column;
     justify-content: center;
     align-items: center;
@@ -768,7 +784,7 @@ form{
 
 .section7-title-text-black {
     color: black;
-    font-size: 3rem;
+    
     font-family: "Nunito", sans-serif;;
     font-weight: 400;
     line-height: 1.2;
@@ -777,7 +793,7 @@ form{
 
 .section7-title-text-purple {
     color: #685BC7;
-    font-size: 3rem;
+    
     font-family: "Nunito", sans-serif;;
     font-weight: 400;
     line-height: 1.2;
@@ -882,14 +898,10 @@ form{
     color: #685BC7;
 }
 
-
-
-
-
 .section7-cta-title {
-    width: 227px;
+    width: 100%;
     height: 25px;
-  
+    text-align: center;
     font-size: 24px;
     font-family:  "Nunito", sans-serif;
     font-weight: 600;
@@ -937,7 +949,7 @@ form{
     align-self: stretch;
     padding-top: 5rem;
     padding-bottom: 3rem;
-    overflow: hidden;
+   
     flex-direction: column;
     justify-content: center;
     align-items: center;
@@ -1041,378 +1053,12 @@ form{
 
 
 
-/* Estilos para o footer */
-.footer-section {
-    width: 100%;
-    background: #F9F9F9;
-    padding-top: 2rem;
-    padding-bottom: 2rem;
-}
-
-.footer-section a{
-    text-decoration: none;
-    color: #161616;
-}
-
-.footer-main {
-    width: 100%;
-   
-    justify-content: space-between;
-    align-items: flex-start;
-    display: inline-flex;
-}
-
-.footer-links-content-span{
-    cursor: pointer;
-}
-
-.footer-links-content-span:hover{
-    color: #685BC7;
-    text-decoration: underline;
-}
-
-.footer-brand {
-    width: 403px;
-    align-self: stretch;
-    flex-direction: column;
-    justify-content: flex-start;
-    align-items: flex-start;
-    gap: 20px;
-    display: inline-flex;
-}
-
-.footer-logo-container {
-    width: 265px;
-    height: 114.37px;
-    flex-direction: column;
-    justify-content: flex-start;
-    align-items: flex-start;
-    gap: 12px;
-    display: flex;
-}
-
-.footer-logo {
-    align-self: stretch;
-   max-width: 200px;
-}
-
-.footer-description {
-    align-self: stretch;
-    color: black;
-    font-size: 20px;
-    font-family: "Nunito", sans-serif;
-    font-weight: 400;
-    line-height: 25px;
-    word-wrap: break-word;
-}
-
-.footer-certifications {
-    flex-direction: column;
-    justify-content: flex-start;
-    align-items: flex-start;
-    gap: 10px;
-    display: flex;
-}
-
-.footer-cert-logo {
-    max-width: 180px;
-    cursor: pointer;
-}
-
-.footer-cert-badge {
-    width: 163px;
-    height: 48px;
-    position: relative;
-    overflow: hidden;
-}
-
-.footer-cert-element {
-    position: absolute;
-    background: black;
-}
-
-.footer-cert-element-1 {
-    width: 10.48px;
-    height: 10.33px;
-    left: 63.01px;
-    top: 10.29px;
-}
-
-.footer-cert-element-2 {
-    width: 10.48px;
-    height: 10.33px;
-    left: 74.32px;
-    top: 10.29px;
-}
-
-.footer-cert-element-3 {
-    width: 10.01px;
-    height: 14.95px;
-    left: 85.62px;
-    top: 10.29px;
-}
-
-.footer-cert-element-4 {
-    width: 2.24px;
-    height: 15.13px;
-    left: 96.99px;
-    top: 5.17px;
-}
-
-.footer-cert-element-5 {
-    width: 9.63px;
-    height: 10.33px;
-    left: 100.19px;
-    top: 10.29px;
-}
-
-.footer-cert-element-6 {
-    width: 15.80px;
-    height: 16.04px;
-    left: 46.32px;
-    top: 4.58px;
-}
-
-.footer-cert-element-7 {
-    width: 116.62px;
-    height: 17.09px;
-    left: 46.38px;
-    top: 26.42px;
-}
-
-.footer-cert-element-8 {
-    width: 17.61px;
-    height: 41.85px;
-    left: 1.36px;
-    top: 6.15px;
-    background: #66BB6A;
-}
-
-.footer-cert-element-9 {
-    width: 17.61px;
-    height: 41.47px;
-    left: 18.96px;
-    top: 6.53px;
-    background: #388E3C;
-}
-
-.footer-cert-element-10 {
-    width: 35.21px;
-    height: 45.68px;
-    left: 1.36px;
-    top: 2.31px;
-}
-
-.footer-cert-element-11 {
-    width: 38.10px;
-    height: 3.10px;
-    left: 0px;
-    top: 6.59px;
-    background: linear-gradient(180deg, rgba(38, 50, 56, 0.35) 0%, rgba(38, 50, 56, 0.15) 42%, rgba(38, 50, 56, 0.02) 89%, rgba(38, 50, 56, 0) 100%);
-}
-
-.footer-cert-element-12 {
-    width: 15.82px;
-    height: 13.27px;
-    left: 11.05px;
-    top: 27.98px;
-}
-
-.footer-cert-element-13 {
-    width: 11.45px;
-    height: 8px;
-    left: 13.39px;
-    top: 36.35px;
-    background: #FAFAFA;
-}
-
-.footer-cert-element-14 {
-    width: 17.72px;
-    height: 12.94px;
-    left: 9.30px;
-    top: 32.39px;
-    background: #FAFAFA;
-}
-
-.footer-cert-element-15 {
-    width: 28.05px;
-    height: 19.64px;
-    left: 5.10px;
-    top: 28.20px;
-    background: #FAFAFA;
-}
-
-.footer-cert-element-16 {
-    width: 35.21px;
-    height: 6.61px;
-    left: 1.36px;
-    top: 0px;
-    background: #E0E0E0;
-}
-
-.footer-cert-element-17 {
-    width: 2.07px;
-    height: 2.05px;
-    left: 4.67px;
-    top: 2.47px;
-    background: white;
-}
-
-.footer-cert-element-18 {
-    width: 2.07px;
-    height: 2.05px;
-    left: 8.45px;
-    top: 2.47px;
-    background: white;
-}
-
-.footer-cert-element-19 {
-    width: 11.61px;
-    height: 11.47px;
-    left: 13.04px;
-    top: 13.48px;
-    background: #FAFAFA;
-}
-
-.footer-links {
-    flex: 1 1 0;
-    flex-direction: column;
-    justify-content: flex-start;
-    align-items: flex-start;
-    gap: 13px;
-    display: inline-flex;
-}
-
-.footer-links-title {
-    align-self: stretch;
-    color: #161616;
-    font-size: 22px;
-    font-family: "Nunito", sans-serif;
-    font-weight: 600;
-    line-height: 25px;
-    word-wrap: break-word;
-}
-
-.footer-links-content {
-    align-self: stretch;
-    color: #161616;
-    font-size: 18px;
-    font-family: "Nunito", sans-serif;
-    font-weight: 400;
-    line-height: 30px;
-    word-wrap: break-word;
-}
-
-.footer-cha-types {
-    flex: 1 1 0;
-    align-self: stretch;
-    flex-direction: column;
-    justify-content: flex-start;
-    align-items: flex-start;
-    gap: 13px;
-    display: inline-flex;
-}
-
-.footer-cha-types-title {
-    align-self: stretch;
-    color: #161616;
-    font-size: 22px;
-    font-family: "Nunito", sans-serif;
-    font-weight: 600;
-    line-height: 25px;
-    word-wrap: break-word;
-}
-
-.footer-cha-types-content {
-    align-self: stretch;
-    height: 207px;
-    color: #161616;
-    font-size: 18px;
-    font-family: "Nunito", sans-serif;
-    font-weight: 400;
-    line-height: 30px;
-    word-wrap: break-word;
-}
-
-.footer-social {
-    flex: 1 1 0;
-    align-self: stretch;
-    flex-direction: column;
-    justify-content: flex-start;
-    align-items: flex-start;
-    gap: 15px;
-    display: inline-flex;
-}
-
-.footer-social-title {
-    align-self: stretch;
-    color: #161616;
-    font-size: 22px;
-    font-family: "Nunito", sans-serif;
-    font-weight: 600;
-    line-height: 25px;
-    word-wrap: break-word;
-}
-
-.footer-social-content {
-    width: 92px;
-    height: 95px;
-    color: #161616;
-    font-size: 18px;
-    font-family: "Nunito", sans-serif;
-    font-weight: 400;
-    line-height: 30px;
-    word-wrap: break-word;
-}
 
 
 
 
 
 
-/* Estilos para a seção 8 */
-.section-copyright {
-    width: 100%;
-    background: #685BC7;
-    padding-top: 2rem;
-    padding-bottom: 2rem;
-}
-
-.section-copyright-footer {
-    width: 100%;
-    background: #685BC7;
-    justify-content: center;
-    align-items: center;
-    gap: 0.7rem;
-    display: inline-flex;
-    font-size: 22px;
-}
-
-.section-copyright-content {
-    text-align: center;
-}
-
-.section-copyright-content-text {
-    color: white;
-    font-size: 1rem;
-    font-family: "Nunito", sans-serif;
-    font-weight: 600;
-    line-height: 1.2;
-    word-wrap: break-word;
-}
-
-.section-copyright-content-link {
-    color: white;
-    font-size: 1rem;
-    font-family: "Nunito", sans-serif;
-    font-weight: 600;
-    text-decoration: underline;
-    line-height: 1.2;
-    word-wrap: break-word;
-}
-.section-copyright-content-link.pol-priv{
-    cursor: pointer;
-}
 
   
 @media (max-width: 1794px) {
@@ -1583,6 +1229,15 @@ form{
   
 }
 
+@media (max-width: 992px) {
+    .container, .container-lg, .container-md, .container-sm {
+        max-width: 900px !important;
+        margin: 0 auto !important;
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+}
+
 @media(max-width: 1200px) {
     .section1 {
         height: 400px;
@@ -1649,12 +1304,19 @@ form{
     .section5-feature-card {
         min-height: 210px;
     }
+    .section7-cha-card {
+        width: 275px;
+    }
+    .section7-cha-img {
+        height: 175px;
+    }
+    .section7-cta-card {
+        width: 275px;
+        height: 175px;
+    }
 
           
 }
-
-
-
 
 @media (max-width: 1000px) {
     .section1 {
@@ -1688,7 +1350,9 @@ form{
         max-width: 45vw;
     }
 
-    
+    .section-title{
+        font-size: 2.5rem;
+    }
     .action-button {
         height: 2.5rem;
     }
@@ -1701,11 +1365,11 @@ form{
         line-height: 1;
     }
     .section4-title-text-dark{
-        font-size: 2.5rem;
+       
         line-height: 1;
     }
     .section4-title-text-purple{
-        font-size: 2.5rem;
+       
         line-height: 1;
     }
     .section4-divider {
@@ -1719,10 +1383,34 @@ form{
     .container, .container-md, .container-sm {
         max-width: 900px !important;
     }
+    .section7-cha-card {
+        width: 200px;
+    }
+    .section7-cha-img {
+        height: 125px;
+    }
+    .section7-cta-card {
+        width: 200px;
+        height: 125px;
+    }
+    .section7-cha-title,
+    .section7-cta-title
+     {
+        font-size:18px;
+    }
+}
+@media (max-width: 1046px) {
+    .section8-content-item {
+        width: 80%;
+        margin: auto;
+    }
 }
 @media (max-width: 940px) {
     .banner-coracao {
         right: 22vw;
+    }
+    .section6-features-container {
+        width: 80%;
     }
 }
 @media (max-width: 878px){
@@ -1798,6 +1486,27 @@ form{
     .section4-divider {
         width: 5rem;
     }
+    .section6-title{
+        padding-left: 2rem;
+        padding-right: 2rem;
+    }
+}
+@media (max-width: 700px) {
+    .section7-cha-card {
+        width: 160px;
+    }
+    .section7-cha-img {
+        height: 115px;
+    }
+    .section7-cta-card {
+        width: 160px;
+        height: 115px;
+    }
+    .section7-cta-title,
+    .section7-cta-button
+    {
+        font-size:14px;
+    }
 }
 @media (max-width: 682px) {
     .banner-coracao {
@@ -1816,6 +1525,9 @@ form{
         height: 3.3rem;
         top:0.5rem;
     }
+    .section5-feature-card {
+        min-height: 230px;
+    }
 }
 @media (max-width: 632px) {
     .banner-coracao {
@@ -1830,7 +1542,19 @@ form{
     }
 }
 @media (max-width: 610px) {
-    
+    .section1{
+        height: fit-content;
+        padding-top: 2rem;
+    }
+    .item-web{
+        display: none;
+    }
+    .item-mobile{
+        display: block;
+    }
+    .banner1-img {
+        max-width: 100%;
+    }
     .container, .container-md, .container-sm {
         max-width: 80vw !important;
     }
@@ -1838,66 +1562,49 @@ form{
         width: 100% !important;
     }
     
-    .section5-content {
-        display: block;
-    }
-    .section5-content{
-        text-align: center;
-    }
-    .section5-feature-card{
-        text-align: left;
-    }
-    .section5-image-container {
-        max-width: 80%;
-    }
-    .section5-image {
-        width: 100%;
-    }
+    
+    
     .section4-divider {
         display: none;
     }
 
-    .section4-title-text-dark {
-        font-size: 3rem;
-    }
-    .section4-title-text-purple{
-        font-size: 3rem;
-    }
+    
     
     .section4-step-box {
-        width: 100%;
+        width: 90%;
+        padding-top: 4rem;
+        margin: auto;
     }
     .section4-step-image {
         max-width: 10rem;
     }
     .section4-content {
-        padding-top: 1rem;
+        padding-top: 0rem;
     }
-    .section4-mobile-steps-container .row{
-        gap:4rem;
+    
+    .section4-step-description,
+    .section4-step-description-bold {
+        font-size: 18px;
     }
-    .section4-step-description {
-        font-size: 1.3rem;
+
+    .section4-step-title {
+        font-size: 24px;
     }
     .section1 {
-        background-image: url(img/mobile/banner1.webp);
+        background:#685BC7;
     }
     .section1 {
         width: 100%;
-        background-size: cover;
-        padding-bottom: 30vh;
+        padding-bottom: 2rem;
     }
     .section1 .div-logo{
         display: block;
         text-align: center;
     }
-    .section1 .div-logo img{
-        max-width: 8rem;
-        margin: auto;
+    .banner-container .form-group{
+        display: block;
     }
-    .banner-container .logo{
-        display: none;
-    }
+   
     .banner-container {
         padding-left: 0 !important;
     }
@@ -1906,9 +1613,9 @@ form{
         margin: auto;
     }
     .main-title {
-        font-size: 4rem;
+        font-size: 3.2rem;
         text-align: center;
-        padding-top: 10vh;
+        padding-top: 1rem;
     }
     .description {
         font-size: 1.5rem;
@@ -1918,11 +1625,20 @@ form{
         max-width: 100%;
         height: 315px;
     }
-    .section1 .form-control {
-        height: calc(1.5em + .75rem + 2px);
+    #email {
         padding: .5rem .75rem;
         height: 70px;
         font-size: 1.5rem;
+        border-radius: .25rem;
+        width: 100%;
+    }
+    #acsubmit {
+        width: 100%;
+        height: 70px;
+        font-size: 1.5rem;
+        border-radius: .25rem;
+        padding: .5rem .75rem;
+        margin-top: 1rem;
     }
     .fields-container {
         gap: 1.5rem;
@@ -1936,11 +1652,11 @@ form{
     }
    
     .section3-title-text-white{
-        font-size: 3rem;
+       
         line-height: 1.2;
     }
     .section3-title-text-pink{
-        font-size: 3rem;
+       
         line-height: 1.2;
     }
     .section3-description-text{
@@ -1952,40 +1668,149 @@ form{
         line-height: 1.2;
     }
     .section3-content{
-        padding-top: 2rem;
+        padding-top: 0rem;
     }
     .section3-description{
         max-width: 100%;
     }
+
+    .section5-header {
+        padding-bottom: 0;
+    }
+    .section5-image-container {
+        max-width: 100%;
+    }
+
+    .section5-feature-title{
+        font-size: 24px;
+    }
+    .section5-feature-description{
+        font-size: 18px;
+    }
+
+    .section5-content {
+        display: block;
+    }
+    .section5-content{
+        text-align: center;
+    }
+    .section5-feature-card{
+        text-align: center;
+        padding: 2rem;
+    }
+    .section5-feature-icon-img {
+        max-width: 100%;
+        margin-bottom: 1rem;
+    }
+
+    .section7-cha-card {
+        width: 320px;
+    }
+    .section7-cha-img {
+        height: 210px;
+    }
+    .section7-cta-card {
+        width: 320px;
+        height: 210px;
+    }
+    .section7-cha-title,
+    .section7-cta-title, .section7-cta-button {
+     
+        font-size: 24px;
+    }
+    .section7-cta-button-wrapper {
+        width: 100%;
+    }
+    .section7-cta-button {
+        width: 100%;
+        position: relative;
+    }
+    .section8-content-item {
+        width: 90%;
+        padding: 2rem;
+    }
+    .section8-coroa {
+        margin: 0 auto;
+        padding-bottom: 1rem;
+    }
+    .section8-header{
+        padding-bottom:1rem;
+    }
    
+
+    .section-blog{
+        background-color: #FBF7EC;
+        padding-bottom: 2rem;
+    }
+    .section6-accordion-button {
+        text-align: center;
+        font-size: 16px;
+    }
+    .section-blog-header {
+        align-self: stretch;
+        padding-top: 3rem;
+        padding-bottom: 1rem;
+        flex-direction: column;
+        justify-content: left;
+        gap: 1rem;
+        display: inline-flex;
+        width: 100%;
+        color: #000;
+        font-family: "Nunito", sans-serif;
+        font-size: 48px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 58px; /* 120.833% */
+    }
+
+    .section-blog-text {
+        color: #161616;
+
+        font-family: "Nunito", sans-serif;
+        font-size: 20px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 25px; /
+    }
+    .section-blog-text a {
+        color: #685BC7;
+        text-decoration: underline;
+    }
+    .section-blog .action-button {
+        width: 80%;
+        margin-top: 1rem;
+        margin-bottom: 1rem;
+    }
     
-}
-@media (max-width: 550px) {
-    .section1 {
-        padding-bottom: 40vh;
+    .section-blog-img{
+        max-width: 315px;
+        margin-top: 1rem;
+        margin-bottom: 1rem;
+        
     }
-    .main-title {
-        padding-top: 5vh;
+    .section-blog-post {
+        max-width: 315px;
+        color: #685BC7;
+        font-family: "Nunito", sans-serif;
+        font-size: 24px;
+        font-style: normal;
+        font-weight: 600;
+        line-height: 28px; /* 116.667% */
+        margin: auto;
     }
-   
+    
 }
 
 @media (max-width: 500px) {
-    .main-title {
-        font-size: 3rem;
-        text-align: center;
-        padding-top: 3vh;
-    }
+   
     .content-container {
         max-width: 90%;
     }
     .container, .container-md, .container-sm {
         max-width: 90vw !important;
     }
-    .section1 {
-        padding-bottom: 30vh;
-    }
     
+        
     
     
     .section3-title-text-white{
@@ -1996,12 +1821,7 @@ form{
         font-size: 2.5rem;
         line-height: 1.2;
     }
-    .section4-title-text-dark {
-        font-size: 2.5rem;
-    }
-    .section4-title-text-purple{
-        font-size: 2.5rem;
-    }
+    
     .section4-step-image {
         max-width: 8.5rem;
     }
@@ -2038,11 +1858,14 @@ form{
     .action-button {
         font-size: 1.3rem;
     }
-    .action-button ,
-    .section1 .form-control {
+    #email {
         height: 50px;
+        font-size: 1.3rem;
     }
-    
+    #acsubmit {
+        height: 50px;
+        font-size: 1.3rem;
+    }
     .section3-title-text-white{
         font-size: 2rem;
         line-height: 1.2;
@@ -2063,10 +1886,7 @@ form{
     .section3-content iframe{
         height: 250px;
     }
-    .section4-title-text-dark {
-        font-size: 2rem;
-    }
-    .section4-title-text-purple{
+    .section-title{
         font-size: 2rem;
     }
     .section4-step-image {
@@ -2102,4 +1922,29 @@ form{
     }
     
 
+}
+
+
+@media (max-width: 390px) {
+    .profile-depoimento{
+        width: 70px;
+        height: fit-content;
+    }
+}
+@media (max-width: 357px) {
+    .profile-depoimento{
+        width: 50px;
+        height: fit-content;
+    }
+    .section8-content-item-profile-item-name{
+        font-size: 14px;
+        padding-top: 0rem;
+        line-height:1.2;
+    }
+    .section8-content-item-profile-item-location,
+    .section8-content-item-profile-item-date{
+        font-size: 12px;
+        line-height:1.2;
+    }
+    
 }

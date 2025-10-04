@@ -432,8 +432,10 @@
         padding-bottom: 3rem;
     } 
 }
-@media (max-width: 1200px) {
-
+@media (max-width: 940px) {
+    .section6-features-container {
+        width: 80%;
+    }
 }
 @media (max-width: 890px){
     .section4-steps-container{
@@ -449,6 +451,10 @@
     }
     .section4-divider {
         width: 5rem;
+    }
+    .section6-title{
+        padding-left: 2rem;
+        padding-right: 2rem;
     }
 }
 @media (max-width: 670px) {
@@ -508,6 +514,10 @@
     }
     .section4-step-description {
         font-size: 1.3rem;
+    }
+    .section6-title{
+        padding-left: 0;
+        padding-right: 0;
     }
 }
 
